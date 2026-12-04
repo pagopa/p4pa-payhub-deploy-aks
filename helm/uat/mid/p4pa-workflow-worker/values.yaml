@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-workflow-worker
-    tag: uat-latest
+    tag: uat-latest@sha256:b646ee82804a0119106b2a541eb64babeb264a6b33ce108a07283960a4efdadf
     pullPolicy: Always
 
   ingress:
