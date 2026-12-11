@@ -63,6 +63,9 @@ microservice-chart:
     CIE_MAIL_SMTP_STARTTLS_REQUIRED: "false"
     CIE_MAIL_SENDER_ADDRESS: "piattaforma-unitaria@noreply.com"
 
+    # TODO https://pagopa.atlassian.net/jira/browse/P4ADEV-5375 analyze performance and evaluate consolidating this value into the application.yml defaults after the BE tasks are completed
+    INGESTION_FLOW_FILES_SEND_NOTIFICATIONS_MAX_CONCURRENT_PROCESSING_ROWS: "2"
+
   keyvault:
     name: "p4pa-d-payhub-kv"
     tenantId: "7788edaf-0346-4068-9d79-c868aed15b3d"
