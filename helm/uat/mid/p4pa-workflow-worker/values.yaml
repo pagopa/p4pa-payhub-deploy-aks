@@ -76,6 +76,8 @@ microservice-chart:
     #CIE_MAIL_SMTP_STARTTLS: "true"
     #CIE_MAIL_SMTP_STARTTLS_REQUIRED: "true"
 
+    INGESTION_FLOW_FILES_SEND_NOTIFICATIONS_MAX_CONCURRENT_PROCESSING_ROWS: "2"
+
   keyvault:
     name: "p4pa-u-payhub-kv"
     tenantId: "7788edaf-0346-4068-9d79-c868aed15b3d"
