@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-migration
-    tag: develop-latest
+    tag: develop-latest@sha256:70a275557f08ddc2b83fae95957e94007d5b6f3ddc46cc320299b306c00a6403
     pullPolicy: Always
 
   ingress:
