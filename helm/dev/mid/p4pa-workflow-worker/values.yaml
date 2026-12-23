@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-workflow-worker
-    tag: develop-latest
+    tag: develop-latest@sha256:9ca67e05adf2b00d8f55b29c682896e15b380e8b4ab6aa724a6915f0013e022d
     pullPolicy: Always
 
   ingress:

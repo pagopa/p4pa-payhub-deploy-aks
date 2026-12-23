@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-debt-positions
-    tag: uat-latest
+    tag: uat-latest@sha256:d164ca5b59f103a1041816cac397ae61cf7236fc74e38666e12ca0a261d91e52
     pullPolicy: Always
 
   ingress:

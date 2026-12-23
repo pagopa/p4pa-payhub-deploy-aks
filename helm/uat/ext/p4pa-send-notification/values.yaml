@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-send-notification
-    tag: uat-latest
+    tag: uat-latest@sha256:000f3ff1e2dafbe305c3bd426bd742da9ba215513f9a73e1ce767e265fc1d321
     pullPolicy: Always
 
   ingress:

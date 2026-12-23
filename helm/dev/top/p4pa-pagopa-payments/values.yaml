@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-pagopa-payments
-    tag: develop-latest
+    tag: develop-latest@sha256:eb409a7de7d82fd638d3df5a4a7ae4cee5f5eee42c9e05b85d342b2249c5d4a2
     pullPolicy: Always
 
   ingress:

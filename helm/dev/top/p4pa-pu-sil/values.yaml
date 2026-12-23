@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/p4pa-pu-sil
-    tag: develop-latest
+    tag: develop-latest@sha256:367721054932759d0c8a11f5f2949af7b78289a1ec07997f889eb9182cdc6625
     pullPolicy: Always
 
   ingress:
